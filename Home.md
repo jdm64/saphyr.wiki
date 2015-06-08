@@ -14,6 +14,8 @@
 * pointers to arrays of no size (@[]int)
 * line numbers in errors
 * cast operator (look at other languages for best syntax)
+* multi-level break/redo/continue with negative numbers is a parse error
+* alignof operator
 
 ### Hard
 
@@ -21,12 +23,35 @@
 * column number and line snippet in errors
 * constants for complex types (struct, array, vec)
 * const type qualifier
+** string literals should return const pointer
 * other type qualifiers (atomic, volatile). research what makes sense to add.
+* function default arguments
+* File imports, build system with many files
+* dynamic size array using llvm push/pop stack and alloca type, size
 
-## Future Todo Items
+## Future Grand Ideas
 
-### Easy
+* smart/unique pointers
 
-### Medium
+> ^^int a; // smart pointer
+>
+> ^int b;  // unique pointer
 
-### Hard
+* function overloading
+
+> overload sum {
+>
+>   int sum_i(int a, int b) { }
+>
+>   int sum_l(int64 a, int64 b) { }
+>
+> }
+
+* operator overloading
+
+> \#[oper(+)]  // attribute
+>
+> MyType add(MyType other) {}
+
+* object orientated programming with classes (user defined name mangling)
+* Macros/Mixins like the c preprocessor but handled by the compiler
