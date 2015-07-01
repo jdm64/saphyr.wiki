@@ -22,7 +22,7 @@
 * column number and line snippet in errors
 * constants for complex types (struct, array, vec)
 * const type qualifier
-** string literals should return const pointer
+ * string literals should return const pointer
 * other type qualifiers (atomic, volatile). research what makes sense to add.
 * function default arguments
 * File imports, build system with many files
