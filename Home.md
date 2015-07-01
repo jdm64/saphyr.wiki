@@ -10,7 +10,6 @@
 
 ### Medium
 
-* make a real auto type instead of null. fix issue where error building type is an auto type
 * anonymous inner union/struct ( struct s { union { int a, b; } } )
 * line numbers in errors
 * cast operator (look at other languages for best syntax)
