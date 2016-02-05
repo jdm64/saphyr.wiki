@@ -10,8 +10,8 @@
 ### Medium
 
 * anonymous inner union/struct ( struct s { union { int a, b; } } )
-* line numbers in errors
-* cast operator (look at other languages for best syntax)
+* column numbers in errors
+* cast operator ( ->as(type) example a->as(int) )
 * multi-level break/redo/continue with negative numbers is a parse error
 * alignof operator
 
