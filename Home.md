@@ -2,7 +2,6 @@
 
 ### Easy
 
-* underscores in variable names (maybe restrict number of underscores in a row?)
 * octal/hex/utf8 escape sequences in char/string literals (ex. \234 \xff \uffff )
 * different but castable types in ternary operator ( cond? 0 : 4.9 )
 * add error if switch cases are not all the same type
@@ -11,7 +10,6 @@
 
 * anonymous inner union/struct ( struct s { union { int a, b; } } )
 * column numbers in errors
-* cast operator ( ->as(type) example a->as(int) )
 * multi-level break/redo/continue with negative numbers is a parse error
 * alignof operator
 
@@ -20,8 +18,6 @@
 * constant expression folding
 * column number and line snippet in errors
 * constants for complex types (struct, array, vec)
-* const type qualifier
- * string literals should return const pointer
 * other type qualifiers (atomic, volatile). research what makes sense to add.
 * function default arguments
 * File imports, build system with many files
